@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Graviflip — mine, build, fall upward</title>
+<link rel="stylesheet" href="./src/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%230b1026'/%3E%3Cpath d='M8 2l5 4-5 8-5-8z' fill='%236df3ff'/%3E%3C/svg%3E">
+</head>
+<body>
+<div id="app">
+  <canvas id="scene" aria-label="Graviflip: a floating voxel island with an upside-down island above it. Mine and build blocks, flip gravity, collect eight crystals."></canvas>
+
+  <div id="hud" class="hidden">
+    <div class="panel corner top-left">
+      <div class="label">CRYSTALS</div>
+      <div class="row"><span id="crystal-count" class="big">0</span><span class="faint">/ 8</span></div>
+      <div id="crystal-pips" class="pips"></div>
+    </div>
+
+    <div class="panel corner top-right">
+      <div class="label">LIVES</div>
+      <div id="lives" class="hearts">♥♥♥</div>
+      <div class="label clock-label">TIME</div>
+      <div id="clock" class="big">0:00</div>
+    </div>
+
+    <div id="gravity" class="gravity">
+      <span id="gravity-arrow" class="arrow">↓</span>
+      <span>GRAVITY <strong id="gravity-name">DOWN</strong></span>
+    </div>
+
+    <div id="toast" class="toast"></div>
+    <div id="crosshair" class="crosshair"></div>
+    <div id="nearest" class="nearest">nearest crystal —</div>
+    <div id="hotbar" class="hotbar"></div>
+    <div class="hint">G flip &nbsp;·&nbsp; R restart &nbsp;·&nbsp; WASD move &nbsp;·&nbsp; space jump</div>
+  </div>
+
+  <section id="title-screen" class="screen">
+    <div class="card">
+      <div class="tag">A VOXEL SANDBOX WITH ONE RULE BENT</div>
+      <h1 class="title">GRAVI<br>FLIP</h1>
+      <p class="lede">
+        One island hangs in the dark, and its mirror hangs above it, root-side up.
+        <strong>Press G</strong> and gravity lets go: you fall upward, land on the ceiling, and walk its underside
+        as the floor. Every ledge becomes a fall hazard, and every fall hazard becomes a ledge.
+      </p>
+      <div class="controls">
+        <div><kbd>W A S D</kbd> walk</div>
+        <div><kbd>Mouse</kbd> look</div>
+        <div><kbd>Space</kbd> jump</div>
+        <div><kbd>G</kbd> flip gravity</div>
+        <div><kbd>Left click</kbd> mine</div>
+        <div><kbd>Right click</kbd> build</div>
+        <div><kbd>1–4</kbd> pick block</div>
+        <div><kbd>R</kbd> restart</div>
+      </div>
+      <button id="start-button" class="button" type="button">Enter the island</button>
+      <p class="goal">Find all <strong>8 crystals</strong> — four above the turf, four that only a fall upward reaches. Three lives. The void is patient.</p>
+    </div>
+  </section>
+
+  <section id="win-screen" class="screen hidden">
+    <div class="card">
+      <div class="tag">ISLAND CLEARED</div>
+      <h2 class="headline">EIGHT OF EIGHT</h2>
+      <p class="lede">Every crystal gathered, both islands walked on both faces. The mirror holds nothing more.</p>
+      <div class="stats">
+        <div><span class="label">SCORE</span><span id="win-score" class="stat">0</span></div>
+        <div><span class="label">TIME</span><span id="win-time" class="stat">0:00</span></div>
+        <div><span class="label">LIVES LEFT</span><span id="win-lives" class="stat">0</span></div>
+      </div>
+      <button id="again-button" class="button" type="button">Fall into a new island</button>
+    </div>
+  </section>
+
+  <section id="over-screen" class="screen hidden">
+    <div class="card">
+      <div class="tag">THE VOID WINS</div>
+      <h2 class="headline">GAME OVER</h2>
+      <p class="lede" id="over-note">Three falls, and the island is left behind. Its crystals are still out there.</p>
+      <div class="stats">
+        <div><span class="label">CRYSTALS</span><span id="over-crystals" class="stat">0 / 8</span></div>
+        <div><span class="label">TIME</span><span id="over-time" class="stat">0:00</span></div>
+      </div>
+      <button id="retry-button" class="button" type="button">Try a new island</button>
+    </div>
+  </section>
+
+  <section id="pause-screen" class="screen hidden">
+    <div class="card small">
+      <div class="tag">PAUSED</div>
+      <h2 class="headline">HOLDING STILL</h2>
+      <p class="lede">Click to take the island back. R starts a new one.</p>
+      <button id="resume-button" class="button" type="button">Resume</button>
+    </div>
+  </section>
+</div>
+
+<script src="./vendor/three.min.js"></script>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

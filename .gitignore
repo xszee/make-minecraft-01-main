@@ -1,0 +1,5 @@
+# The screenshot tool's dependencies: reinstalled from tools/package.json, never part of the entry.
+tools/node_modules/
+
+# Local test output (MAKEFUN_OUTPUT_DIR=out node main.ts).
+out/
