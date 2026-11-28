@@ -1,3 +1,4 @@
+// Graviflip — gravity-flip voxel sandbox
 // Boot: build the scene, the island, the body and the interfaces, then run the one loop — read the
 // controls, advance the game in fixed 1/60 s steps, paint, and hand the HUD the numbers it shows.
 // While the title screen is up the camera orbits the island; in play it sits in the player's eye,

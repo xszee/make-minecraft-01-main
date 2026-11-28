@@ -1,3 +1,4 @@
+// Graviflip — gravity-flip voxel sandbox
 // The rules of Graviflip in one place: the run's clock, lives and crystals, what a click breaks and
 // builds, what pressing G does to gravity, and how a run is won, lost or started again. The body, the
 // blocks and the crystals each keep their own file; this is the layer that ties them together.

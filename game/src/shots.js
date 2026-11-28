@@ -1,3 +1,4 @@
+// Graviflip — gravity-flip voxel sandbox
 // The screenshot scenes behind ?shot=start|play|flip|win. Each sets a real game state — a body standing
 // on the turf or hanging from the ceiling, blocks mined and placed, crystals taken — and aims the real
 // camera, so a shot is a render of the game playing, not a drawing of it.
