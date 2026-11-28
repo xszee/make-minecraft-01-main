@@ -1,8 +1,8 @@
 # Graviflip
 
-[![make.fun · make-minecraft-01](https://make.fun/badge/make-minecraft-01.svg)](https://make.fun/c/make-minecraft-01)
-[![Rank](https://make.fun/badge/xszee/make-minecraft-01-main/rank.svg)](https://make.fun/c/make-minecraft-01)
-[![Reward](https://make.fun/badge/xszee/make-minecraft-01-main/reward.svg)](https://make.fun/c/make-minecraft-01)
+[![make.fun · make-minecraft-01](https://make.fun/badge/make-minecraft-01.svg)](https://make.fun/bounty/make-minecraft-01?utm_source=github&utm_medium=readme&utm_campaign=make-minecraft-01)
+[![rank](https://make.fun/badge/make-minecraft-01/xszee/make-minecraft-01-main/rank.svg)](https://make.fun/bounty/make-minecraft-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=make-minecraft-01)
+[![reward](https://make.fun/badge/make-minecraft-01/xszee/make-minecraft-01-main/reward.svg)](https://make.fun/bounty/make-minecraft-01?utm_source=github&utm_medium=readme&utm_campaign=make-minecraft-01)
 
 A first-person voxel sandbox that runs in a desktop browser from its own files, offline. One floating
 island hangs in the dark, and its mirror hangs above it, root-side up. Mine it, build on it, and find
